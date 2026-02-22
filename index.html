@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>[YOUR NAME] | Resume</title>
+
+<style>
+:root {
+    --primary: #2563eb;
+    --dark: #111827;
+    --light: #f9fafb;
+    --gray: #6b7280;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--light);
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+nav {
+    position: fixed;
+    width: 100%;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    padding: 15px 0;
+    z-index: 1000;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--primary);
+}
+
+section {
+    padding: 100px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, #2563eb, #1e40af);
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero h2 {
+    font-weight: 400;
+    margin: 10px 0;
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 10px 25px;
+    border-radius: 25px;
+    border: none;
+    background: white;
+    color: var(--primary);
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 2rem;
+    color: var(--primary);
+}
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.skill {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.skill-bar {
+    height: 8px;
+    background: #e5e7eb;
+    border-radius: 10px;
+    margin-top: 10px;
+    overflow: hidden;
+}
+
+.skill-bar span {
+    display: block;
+    height: 100%;
+    background: var(--primary);
+}
+
+.timeline {
+    position: relative;
+    margin: 20px 0;
+    padding-left: 30px;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 10px;
+    top: 0;
+    width: 3px;
+    height: 100%;
+    background: var(--primary);
+}
+
+.timeline-item {
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -2px;
+    top: 5px;
+    width: 12px;
+    height: 12px;
+    background: var(--primary);
+    border-radius: 50%;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.contact a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.fade {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.8s ease;
+}
+
+.fade.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: white;
+    margin-top: 50px;
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+<h1>[YOUR NAME]</h1>
+<h2>[YOUR JOB TITLE]</h2>
+<p>Experienced engineering leader with deep expertise in Java, Microservices, and Cloud-native systems.</p>
+<a href="#contact"><button class="btn">Get In Touch</button></a>
+</section>
+
+<section id="about" class="fade">
+<h2 class="section-title">About Me</h2>
+<p>
+I am a results-driven Technical Delivery Manager with 17+ years of experience leading enterprise platforms across healthcare, banking, and e-commerce domains. 
+I combine hands-on technical depth in Java & Spring Boot with strategic leadership in Agile delivery, CI/CD transformation, and scalable architecture.
+</p>
+</section>
+
+<section id="skills" class="fade">
+<h2 class="section-title">Skills</h2>
+<div class="skills">
+<div class="skill">Java / Spring Boot<div class="skill-bar"><span style="width:95%"></span></div></div>
+<div class="skill">Microservices & REST APIs<div class="skill-bar"><span style="width:92%"></span></div></div>
+<div class="skill">AWS & Cloud<div class="skill-bar"><span style="width:80%"></span></div></div>
+<div class="skill">CI/CD & DevOps<div class="skill-bar"><span style="width:85%"></span></div></div>
+<div class="skill">Kafka / Distributed Systems<div class="skill-bar"><span style="width:88%"></span></div></div>
+<div class="skill">Leadership & Delivery<div class="skill-bar"><span style="width:97%"></span></div></div>
+</div>
+</section>
+
+<section id="experience" class="fade">
+<h2 class="section-title">Work Experience</h2>
+<div class="timeline">
+
+<div class="timeline-item">
+<h3>Associate Manager – Technical Delivery Lead</h3>
+<p><strong>Accenture</strong> | 2021 – Present</p>
+<p>Leading multi-POD delivery, scaling teams 5→50+, improving reliability by 27%, reducing deployment timelines by 40%, and driving CI/CD maturity.</p>
+</div>
+
+<div class="timeline-item">
+<h3>Technical Lead</h3>
+<p><strong>Virtusa</strong> | 2018 – 2021</p>
+<p>Owned production systems, incident triage, RCA resolution, and architectural improvements for enterprise applications.</p>
+</div>
+
+<div class="timeline-item">
+<h3>Offshore Tech Lead</h3>
+<p><strong>Accenture</strong> | 2013 – 2018</p>
+<p>Managed concurrent workstreams, optimized legacy Java performance, and strengthened cross-functional collaboration.</p>
+</div>
+
+</div>
+</section>
+
+<section id="projects" class="fade">
+<h2 class="section-title">Projects</h2>
+<div class="projects">
+
+<div class="card">
+<h3>GenAI Java Spring Boot LLM Platform</h3>
+<p>Built a persona-driven GenAI platform using OpenAI LLM with Spring Boot. Implemented strongly-typed responses, retry logic, logging, metrics, and configurable behavior. Integrated prompt enrichment and RAG-ready architecture.</p>
+</div>
+
+<div class="card">
+<h3>Enterprise Microservices Platform</h3>
+<p>Designed and governed 30+ microservices ecosystem with Kafka-driven communication, CI/CD pipelines, Docker & Kubernetes deployment.</p>
+</div>
+
+<div class="card">
+<h3>Cloud Migration Initiative</h3>
+<p>Led AWS migration strategy including EC2, IAM, CI/CD automation and resilience engineering improvements.</p>
+</div>
+
+</div>
+</section>
+
+<section id="education" class="fade">
+<h2 class="section-title">Education</h2>
+<p><strong>B.Tech, Computer Science & Engineering</strong></p>
+<p>DIET | 2007</p>
+</section>
+
+<section id="contact" class="fade">
+<h2 class="section-title">Contact</h2>
+<p>Email: <a href="mailto:[YOUR EMAIL]">[YOUR EMAIL]</a></p>
+<p>LinkedIn: <a href="#">[YOUR LINKEDIN URL]</a></p>
+<p>GitHub: <a href="#">[YOUR GITHUB URL]</a></p>
+</section>
+
+<footer>
+<p>© 2026 [YOUR NAME]. All Rights Reserved.</p>
+</footer>
+
+<script>
+const faders = document.querySelectorAll('.fade');
+
+const appearOptions = {
+    threshold: 0.2
+};
+
+const appearOnScroll = new IntersectionObserver(function(entries, observer) {
+    entries.forEach(entry => {
+        if (!entry.isIntersecting) {
+            return;
+        } else {
+            entry.target.classList.add('show');
+            observer.unobserve(entry.target);
+        }
+    });
+}, appearOptions);
+
+faders.forEach(fader => {
+    appearOnScroll.observe(fader);
+});
+</script>
+
+</body>
+</html>

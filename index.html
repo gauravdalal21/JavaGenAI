@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>[YOUR NAME] | Resume</title>
+<title>GAURAV DALAL | Technical Delivery Manager</title>
 
 <style>
 :root {
     --primary: #2563eb;
-    --dark: #111827;
-    --light: #f9fafb;
-    --gray: #6b7280;
+    --dark: #0f172a;
+    --light: #f8fafc;
+    --gray: #64748b;
 }
 
 * {
@@ -41,6 +41,7 @@ nav ul {
     justify-content: center;
     list-style: none;
     gap: 30px;
+    flex-wrap: wrap;
 }
 
 nav a {
@@ -66,24 +67,32 @@ section {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    background: linear-gradient(to right, #2563eb, #1e40af);
+    background: linear-gradient(135deg, #2563eb, #1e3a8a);
     color: white;
     text-align: center;
+    padding: 0 20px;
 }
 
 .hero h1 {
     font-size: 3rem;
+    letter-spacing: 1px;
 }
 
 .hero h2 {
     font-weight: 400;
-    margin: 10px 0;
+    margin: 15px 0;
+}
+
+.hero p {
+    max-width: 700px;
+    margin-top: 10px;
+    opacity: 0.95;
 }
 
 .btn {
-    margin-top: 20px;
-    padding: 10px 25px;
-    border-radius: 25px;
+    margin-top: 25px;
+    padding: 12px 28px;
+    border-radius: 30px;
     border: none;
     background: white;
     color: var(--primary);
@@ -93,7 +102,7 @@ section {
 }
 
 .btn:hover {
-    transform: translateY(-3px);
+    transform: translateY(-4px);
 }
 
 .section-title {
@@ -105,20 +114,20 @@ section {
 
 .skills {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 20px;
 }
 
 .skill {
     background: white;
-    padding: 15px;
-    border-radius: 8px;
+    padding: 20px;
+    border-radius: 10px;
     box-shadow: 0 5px 15px rgba(0,0,0,0.05);
 }
 
 .skill-bar {
     height: 8px;
-    background: #e5e7eb;
+    background: #e2e8f0;
     border-radius: 10px;
     margin-top: 10px;
     overflow: hidden;
@@ -147,17 +156,17 @@ section {
 }
 
 .timeline-item {
-    margin-bottom: 30px;
+    margin-bottom: 40px;
     position: relative;
 }
 
 .timeline-item::before {
     content: "";
     position: absolute;
-    left: -2px;
+    left: -3px;
     top: 5px;
-    width: 12px;
-    height: 12px;
+    width: 14px;
+    height: 14px;
     background: var(--primary);
     border-radius: 50%;
 }
@@ -165,19 +174,19 @@ section {
 .projects {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 20px;
+    gap: 25px;
 }
 
 .card {
     background: white;
-    padding: 20px;
-    border-radius: 10px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
     transition: 0.3s;
 }
 
 .card:hover {
-    transform: translateY(-5px);
+    transform: translateY(-6px);
 }
 
 .contact a {
@@ -187,7 +196,7 @@ section {
 
 .fade {
     opacity: 0;
-    transform: translateY(20px);
+    transform: translateY(30px);
     transition: all 0.8s ease;
 }
 
@@ -198,14 +207,16 @@ section {
 
 footer {
     text-align: center;
-    padding: 20px;
+    padding: 30px;
     background: white;
-    margin-top: 50px;
 }
 
 @media (max-width: 768px) {
     .hero h1 {
         font-size: 2.2rem;
+    }
+    nav ul {
+        gap: 15px;
     }
 }
 </style>
@@ -225,17 +236,21 @@ footer {
 </nav>
 
 <section class="hero">
-<h1>[YOUR NAME]</h1>
-<h2>[YOUR JOB TITLE]</h2>
-<p>Experienced engineering leader with deep expertise in Java, Microservices, and Cloud-native systems.</p>
-<a href="#contact"><button class="btn">Get In Touch</button></a>
+<h1>GAURAV DALAL</h1>
+<h2>Technical Delivery Manager</h2>
+<p>
+Hands-on Technical Delivery Manager with 17+ years of experience delivering large-scale enterprise systems across healthcare, banking, retail, and e-commerce domains. 
+Operating at the intersection of engineering, architecture, and delivery excellence.
+</p>
+<a href="#contact"><button class="btn">Contact Me</button></a>
 </section>
 
 <section id="about" class="fade">
 <h2 class="section-title">About Me</h2>
 <p>
-I am a results-driven Technical Delivery Manager with 17+ years of experience leading enterprise platforms across healthcare, banking, and e-commerce domains. 
-I combine hands-on technical depth in Java & Spring Boot with strategic leadership in Agile delivery, CI/CD transformation, and scalable architecture.
+I specialize in building resilient, scalable microservices platforms using Java, Spring Boot, and distributed architectures. 
+I have scaled engineering teams from 5 to 50+ members, improved platform reliability by 27%, and accelerated CI/CD maturity by 40%. 
+I combine deep technical expertise with stakeholder alignment, release governance, and engineering excellence practices.
 </p>
 </section>
 
@@ -244,10 +259,10 @@ I combine hands-on technical depth in Java & Spring Boot with strategic leadersh
 <div class="skills">
 <div class="skill">Java / Spring Boot<div class="skill-bar"><span style="width:95%"></span></div></div>
 <div class="skill">Microservices & REST APIs<div class="skill-bar"><span style="width:92%"></span></div></div>
-<div class="skill">AWS & Cloud<div class="skill-bar"><span style="width:80%"></span></div></div>
-<div class="skill">CI/CD & DevOps<div class="skill-bar"><span style="width:85%"></span></div></div>
-<div class="skill">Kafka / Distributed Systems<div class="skill-bar"><span style="width:88%"></span></div></div>
-<div class="skill">Leadership & Delivery<div class="skill-bar"><span style="width:97%"></span></div></div>
+<div class="skill">AWS (EC2, IAM)<div class="skill-bar"><span style="width:80%"></span></div></div>
+<div class="skill">CI/CD (Jenkins, Git)<div class="skill-bar"><span style="width:85%"></span></div></div>
+<div class="skill">Kafka & Distributed Systems<div class="skill-bar"><span style="width:88%"></span></div></div>
+<div class="skill">Leadership & Delivery Governance<div class="skill-bar"><span style="width:97%"></span></div></div>
 </div>
 </section>
 
@@ -258,19 +273,19 @@ I combine hands-on technical depth in Java & Spring Boot with strategic leadersh
 <div class="timeline-item">
 <h3>Associate Manager – Technical Delivery Lead</h3>
 <p><strong>Accenture</strong> | 2021 – Present</p>
-<p>Leading multi-POD delivery, scaling teams 5→50+, improving reliability by 27%, reducing deployment timelines by 40%, and driving CI/CD maturity.</p>
+<p>Leading end-to-end delivery across multiple PODs, scaling teams 5→50+, improving platform resilience by 27%, and reducing deployment timelines by 40% through CI/CD maturity.</p>
 </div>
 
 <div class="timeline-item">
 <h3>Technical Lead</h3>
 <p><strong>Virtusa</strong> | 2018 – 2021</p>
-<p>Owned production systems, incident triage, RCA resolution, and architectural improvements for enterprise applications.</p>
+<p>Owned production systems, incident triage, root cause analysis, and architectural enhancements for enterprise Java applications.</p>
 </div>
 
 <div class="timeline-item">
 <h3>Offshore Tech Lead</h3>
 <p><strong>Accenture</strong> | 2013 – 2018</p>
-<p>Managed concurrent workstreams, optimized legacy Java performance, and strengthened cross-functional collaboration.</p>
+<p>Managed concurrent workstreams, optimized legacy Java systems, and strengthened cross-functional collaboration with onshore teams.</p>
 </div>
 
 </div>
@@ -282,17 +297,23 @@ I combine hands-on technical depth in Java & Spring Boot with strategic leadersh
 
 <div class="card">
 <h3>GenAI Java Spring Boot LLM Platform</h3>
-<p>Built a persona-driven GenAI platform using OpenAI LLM with Spring Boot. Implemented strongly-typed responses, retry logic, logging, metrics, and configurable behavior. Integrated prompt enrichment and RAG-ready architecture.</p>
+<p>
+Built a persona-driven GenAI platform using OpenAI LLM with Spring Boot. Implemented strongly-typed responses, configurable behavior, retry logic, logging & metrics for LLM calls, and RAG-ready prompt enrichment architecture.
+</p>
 </div>
 
 <div class="card">
 <h3>Enterprise Microservices Platform</h3>
-<p>Designed and governed 30+ microservices ecosystem with Kafka-driven communication, CI/CD pipelines, Docker & Kubernetes deployment.</p>
+<p>
+Designed and governed 30+ microservices ecosystem with Kafka-driven communication, Docker & Kubernetes deployment, and robust CI/CD pipelines.
+</p>
 </div>
 
 <div class="card">
-<h3>Cloud Migration Initiative</h3>
-<p>Led AWS migration strategy including EC2, IAM, CI/CD automation and resilience engineering improvements.</p>
+<h3>AWS Cloud Enablement Initiative</h3>
+<p>
+Led AWS-based deployment strategy using EC2, IAM, and automation pipelines to improve scalability, resilience, and operational efficiency.
+</p>
 </div>
 
 </div>
@@ -301,37 +322,30 @@ I combine hands-on technical depth in Java & Spring Boot with strategic leadersh
 <section id="education" class="fade">
 <h2 class="section-title">Education</h2>
 <p><strong>B.Tech, Computer Science & Engineering</strong></p>
-<p>DIET | 2007</p>
+<p>2007</p>
 </section>
 
 <section id="contact" class="fade">
 <h2 class="section-title">Contact</h2>
-<p>Email: <a href="mailto:[YOUR EMAIL]">[YOUR EMAIL]</a></p>
-<p>LinkedIn: <a href="#">[YOUR LINKEDIN URL]</a></p>
-<p>GitHub: <a href="#">[YOUR GITHUB URL]</a></p>
+<p>Email: <a href="mailto:gauravdalal.itprof@gmail.com">gauravdalal.itprof@gmail.com</a></p>
+<p>LinkedIn: <a href="#">[ADD LINKEDIN URL]</a></p>
+<p>GitHub: <a href="#">[ADD GITHUB URL]</a></p>
 </section>
 
 <footer>
-<p>© 2026 [YOUR NAME]. All Rights Reserved.</p>
+<p>© 2026 GAURAV DALAL. All Rights Reserved.</p>
 </footer>
 
 <script>
 const faders = document.querySelectorAll('.fade');
 
-const appearOptions = {
-    threshold: 0.2
-};
-
 const appearOnScroll = new IntersectionObserver(function(entries, observer) {
     entries.forEach(entry => {
-        if (!entry.isIntersecting) {
-            return;
-        } else {
-            entry.target.classList.add('show');
-            observer.unobserve(entry.target);
-        }
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('show');
+        observer.unobserve(entry.target);
     });
-}, appearOptions);
+}, { threshold: 0.2 });
 
 faders.forEach(fader => {
     appearOnScroll.observe(fader);
